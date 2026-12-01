@@ -1299,7 +1299,9 @@
     "false possessive: its vs it's (confusing the apostrophe)",
     "false possessive: their vs there vs they're",
     "kind of + singular noun (wrong) vs kind of + plural/idea (right)",
-    "sort of + singular noun (wrong) vs sort of + plural/idea (right)"
+    "sort of + singular noun (wrong) vs sort of + plural/idea (right)",
+    "sometimes vs some time",
+    "either vs neither (in questions)"
   ],
-  "last_updated": "2026-11-30T23:11:02.501308"
+  "last_updated": "2026-12-01T04:26:29.622039"
 }
