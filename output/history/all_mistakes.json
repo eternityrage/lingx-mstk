@@ -1325,7 +1325,9 @@
     "basically vs basically+emphasis misuse",
     "kind of vs understatement too strong",
     "either ... or vs either ... or (reversed order with mismatch)",
-    "neither ... nor vs neither ... nor (correlative interruption)"
+    "neither ... nor vs neither ... nor (correlative interruption)",
+    "before i left, i locked the door vs after i left, i locked the door",
+    "walking to the station, the rain started vs walking to the station, i got soaked when the rain started"
   ],
-  "last_updated": "2026-12-04T02:38:17.154523"
+  "last_updated": "2026-12-04T14:36:41.763880"
 }
