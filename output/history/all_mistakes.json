@@ -1373,7 +1373,9 @@
     "tighten the screws before removing the cover vs tighten the screws after removing the cover",
     "after finishing the report, the printer jammed vs after finishing the report, i noticed the printer jam",
     "forget to do vs forget doing",
-    "try to do vs try doing"
+    "try to do vs try doing",
+    "a vs an (sound-based article choice)",
+    "didn't vs don't (tense drift in tag/echo questions)"
   ],
-  "last_updated": "2026-12-09T03:15:38.496510"
+  "last_updated": "2026-12-09T13:49:58.448701"
 }
