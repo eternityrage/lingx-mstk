@@ -1375,7 +1375,9 @@
     "forget to do vs forget doing",
     "try to do vs try doing",
     "a vs an (sound-based article choice)",
-    "didn't vs don't (tense drift in tag/echo questions)"
+    "didn't vs don't (tense drift in tag/echo questions)",
+    "kind of + adjective vs kind of + past tense verb",
+    "sort of + adjective vs sort of + noun phrase"
   ],
-  "last_updated": "2026-12-09T13:49:58.448701"
+  "last_updated": "2026-12-09T20:25:58.881150"
 }
