@@ -1371,7 +1371,9 @@
     "a lot vs lots of (too generic)",
     "consistently vs continuously (subtle overcorrection)",
     "tighten the screws before removing the cover vs tighten the screws after removing the cover",
-    "after finishing the report, the printer jammed vs after finishing the report, i noticed the printer jam"
+    "after finishing the report, the printer jammed vs after finishing the report, i noticed the printer jam",
+    "forget to do vs forget doing",
+    "try to do vs try doing"
   ],
-  "last_updated": "2026-12-09T00:32:46.827132"
+  "last_updated": "2026-12-09T03:15:38.496510"
 }
