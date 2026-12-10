@@ -1379,7 +1379,9 @@
     "kind of + adjective vs kind of + past tense verb",
     "sort of + adjective vs sort of + noun phrase",
     "either you can start now or you can wait later (broken parallelism) vs either you can start now or you can wait later (parallel verbs emphasized)",
-    "not only did he apologize, but he also promised to change (parallel patterns) vs not only did he apologize, but he also promised to change (kept parallel)"
+    "not only did he apologize, but he also promised to change (parallel patterns) vs not only did he apologize, but he also promised to change (kept parallel)",
+    "interested in doing vs interested to do",
+    "good at vs good for"
   ],
-  "last_updated": "2026-12-10T00:39:04.276004"
+  "last_updated": "2026-12-10T04:53:44.500413"
 }
