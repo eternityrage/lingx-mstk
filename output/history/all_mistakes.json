@@ -1399,7 +1399,9 @@
     "go to school vs go to the school",
     "in bed vs in the bed",
     "i tried doing the test vs i tried to do the test",
-    "i would like doing vs i would like to do"
+    "i would like doing vs i would like to do",
+    "that vs which (restrictive vs non-restrictive): “the report that you sent…” vs “the report, which you sent…”",
+    "that vs which: restrictive relative clause with “which” (common native error)"
   ],
-  "last_updated": "2026-12-12T03:04:47.257909"
+  "last_updated": "2026-12-12T06:55:57.835654"
 }
