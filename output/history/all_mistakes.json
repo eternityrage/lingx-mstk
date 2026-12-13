@@ -1407,7 +1407,9 @@
     "the team are vs the team is",
     "each of the students have vs each of the students has",
     "the reason (that) vs the reason which",
-    "the time (that) vs the time which"
+    "the time (that) vs the time which",
+    "he said, “i am tired” vs he said (that) he was tired",
+    "she said, “i’ll call you” vs she said (that) she would call me"
   ],
-  "last_updated": "2026-12-12T21:54:51.684631"
+  "last_updated": "2026-12-13T01:51:21.668570"
 }
