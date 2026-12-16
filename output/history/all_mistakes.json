@@ -1445,7 +1445,9 @@
     "none of the data is updated vs none of the data are updated",
     "each of the students have finished vs each of the students has finished",
     "take a shower vs have a shower",
-    "take responsibility vs make responsibility"
+    "take responsibility vs make responsibility",
+    "passive overuse #1 (“is being reviewed” vs “we’re reviewing”)",
+    "passive overuse #2 (unnecessary “was completed” vs “completed”)"
   ],
-  "last_updated": "2026-12-16T12:57:19.006408"
+  "last_updated": "2026-12-16T16:58:09.089785"
 }
