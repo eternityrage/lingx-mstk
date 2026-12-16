@@ -1443,7 +1443,9 @@
     "avoid + gerund vs avoid + infinitive",
     "admit + gerund vs admit + infinitive",
     "none of the data is updated vs none of the data are updated",
-    "each of the students have finished vs each of the students has finished"
+    "each of the students have finished vs each of the students has finished",
+    "take a shower vs have a shower",
+    "take responsibility vs make responsibility"
   ],
-  "last_updated": "2026-12-16T08:23:26.172648"
+  "last_updated": "2026-12-16T12:57:19.006408"
 }
