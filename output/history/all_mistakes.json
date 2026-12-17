@@ -1457,7 +1457,9 @@
     "comma splice vs correct with period/semicolon: \"i stayed home, it was raining.\" vs \"i stayed home; it was raining.\"",
     "run-on sentence (no punctuation) vs correct: \"i finished the report i sent it\" vs \"i finished the report, and i sent it.\"",
     "an old italian restaurant vs an italian old restaurant",
-    "a small wooden table vs a wooden small table"
+    "a small wooden table vs a wooden small table",
+    "very vs really (adjective intensifier overuse)",
+    "so vs such (intensifier grammar)"
   ],
-  "last_updated": "2026-12-17T12:44:45.223308"
+  "last_updated": "2026-12-17T16:19:49.323942"
 }
