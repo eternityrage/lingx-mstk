@@ -1453,7 +1453,9 @@
     "might want to vs must want to",
     "as of vs from",
     "i mean vs i meant (tense slip in email)",
-    "late vs lately (time meaning swap)"
+    "late vs lately (time meaning swap)",
+    "comma splice vs correct with period/semicolon: \"i stayed home, it was raining.\" vs \"i stayed home; it was raining.\"",
+    "run-on sentence (no punctuation) vs correct: \"i finished the report i sent it\" vs \"i finished the report, and i sent it.\""
   ],
-  "last_updated": "2026-12-16T23:46:12.954445"
+  "last_updated": "2026-12-17T07:52:29.866159"
 }
