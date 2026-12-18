@@ -1463,7 +1463,9 @@
     "is being reviewed vs we’re reviewing",
     "was completed vs completed",
     "many vs a lot of (professional writing: quantifier mismatch)",
-    "more vs most with uncountables (wrong quantifier intensity)"
+    "more vs most with uncountables (wrong quantifier intensity)",
+    "cooperate vs collaborate",
+    "advise vs advice / advise vs advise against"
   ],
-  "last_updated": "2026-12-17T21:47:43.390896"
+  "last_updated": "2026-12-18T07:27:07.642038"
 }
