@@ -1471,7 +1471,9 @@
     "each of the team members is vs each of the team members are",
     "neither of the options is vs neither of the options are",
     "a large old house vs an old large house",
-    "a beautiful big screen vs a big beautiful screen"
+    "a beautiful big screen vs a big beautiful screen",
+    "who vs whom (object position) — “whom did you meet?” vs “who did you meet?”",
+    "who vs whom (after preposition) — “to whom should i speak?” vs “to who should i speak?”"
   ],
-  "last_updated": "2026-12-18T18:38:58.551724"
+  "last_updated": "2026-12-18T21:37:15.541852"
 }
