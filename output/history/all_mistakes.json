@@ -1495,7 +1495,9 @@
     "i stayed home, it was raining vs i stayed home; it was raining",
     "i finished the report, i sent it vs i finished the report; i sent it",
     "who vs that in defining relative clauses",
-    "where vs that/which (place references)"
+    "where vs that/which (place references)",
+    "less vs fewer (people) vs less (things)",
+    "who did you give the book to? vs who did you give the book? (missing 'to')"
   ],
-  "last_updated": "2026-12-21T08:00:32.883323"
+  "last_updated": "2026-12-21T14:47:26.420193"
 }
