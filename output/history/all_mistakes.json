@@ -1551,7 +1551,9 @@
     "i feel sick vs i am sick",
     "the soup tastes great vs the soup is great",
     "sit down vs sit downed",
-    "lay down vs lay down it"
+    "lay down vs lay down it",
+    "very + non-gradable adjective (e.g., “very unique”) vs “truly/quite/totally unique”",
+    "extremely + non-gradable adjective (e.g., “extremely impossible”) vs “absolutely impossible”"
   ],
-  "last_updated": "2026-12-26T18:38:40.644789"
+  "last_updated": "2026-12-26T21:24:32.686142"
 }
