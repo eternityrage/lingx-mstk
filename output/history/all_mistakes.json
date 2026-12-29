@@ -1575,7 +1575,9 @@
     "either the manager or the employees are meeting us today vs either the manager or the employees is meeting us today",
     "neither the students nor the teacher are ready vs neither the students nor the teacher is ready",
     "take a break vs do a break",
-    "catch a bus vs take a bus"
+    "catch a bus vs take a bus",
+    "in 2018 vs on 2018",
+    "at the afternoon vs in the afternoon"
   ],
-  "last_updated": "2026-12-29T08:54:35.053157"
+  "last_updated": "2026-12-29T14:50:01.825688"
 }
