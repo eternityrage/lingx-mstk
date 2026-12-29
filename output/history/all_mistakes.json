@@ -1573,7 +1573,9 @@
     "if he were to accept vs if he was to accept",
     "it is essential that she be informed vs it is essential that she is informed",
     "either the manager or the employees are meeting us today vs either the manager or the employees is meeting us today",
-    "neither the students nor the teacher are ready vs neither the students nor the teacher is ready"
+    "neither the students nor the teacher are ready vs neither the students nor the teacher is ready",
+    "take a break vs do a break",
+    "catch a bus vs take a bus"
   ],
-  "last_updated": "2026-12-29T01:30:46.123306"
+  "last_updated": "2026-12-29T08:54:35.053157"
 }
