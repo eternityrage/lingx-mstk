@@ -1577,7 +1577,9 @@
     "take a break vs do a break",
     "catch a bus vs take a bus",
     "in 2018 vs on 2018",
-    "at the afternoon vs in the afternoon"
+    "at the afternoon vs in the afternoon",
+    "a + plural proper noun vs the + plural proper noun (abstract/proper noun use)",
+    "the + abstract noun vs zero article (abstract purpose)"
   ],
-  "last_updated": "2026-12-29T14:50:01.825688"
+  "last_updated": "2026-12-29T17:46:00.628882"
 }
