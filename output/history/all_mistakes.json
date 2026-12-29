@@ -1571,7 +1571,9 @@
     "the person who i talked to vs the person that i talked to",
     "the car that broke vs the car which broke",
     "if he were to accept vs if he was to accept",
-    "it is essential that she be informed vs it is essential that she is informed"
+    "it is essential that she be informed vs it is essential that she is informed",
+    "either the manager or the employees are meeting us today vs either the manager or the employees is meeting us today",
+    "neither the students nor the teacher are ready vs neither the students nor the teacher is ready"
   ],
-  "last_updated": "2026-12-28T23:39:25.620787"
+  "last_updated": "2026-12-29T01:30:46.123306"
 }
