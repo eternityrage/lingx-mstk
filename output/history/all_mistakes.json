@@ -1601,7 +1601,9 @@
     "walking into the room, the cat was already on the couch vs walking into the room, i saw the cat already on the couch",
     "after finishing the report, the printer started smoking vs after i finished the report, the printer started smoking",
     "its vs it’s (apostrophe)",
-    "whose vs who’s (apostrophe)"
+    "whose vs who’s (apostrophe)",
+    "i said that i am tired vs i said that i was tired",
+    "she asked me where i live vs she asked me where i lived"
   ],
-  "last_updated": "2026-12-31T20:47:47.000887"
+  "last_updated": "2026-12-31T23:10:39.952250"
 }
