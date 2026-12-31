@@ -1599,7 +1599,9 @@
     "their vs theirs (possessive vs pronoun)",
     "singular they vs they are (agreement)",
     "walking into the room, the cat was already on the couch vs walking into the room, i saw the cat already on the couch",
-    "after finishing the report, the printer started smoking vs after i finished the report, the printer started smoking"
+    "after finishing the report, the printer started smoking vs after i finished the report, the printer started smoking",
+    "its vs it’s (apostrophe)",
+    "whose vs who’s (apostrophe)"
   ],
-  "last_updated": "2026-12-31T17:44:31.717174"
+  "last_updated": "2026-12-31T20:47:47.000887"
 }
