@@ -1597,7 +1597,9 @@
     "more biggest vs biggest",
     "more smallest vs smallest",
     "their vs theirs (possessive vs pronoun)",
-    "singular they vs they are (agreement)"
+    "singular they vs they are (agreement)",
+    "walking into the room, the cat was already on the couch vs walking into the room, i saw the cat already on the couch",
+    "after finishing the report, the printer started smoking vs after i finished the report, the printer started smoking"
   ],
-  "last_updated": "2026-12-31T14:12:35.808613"
+  "last_updated": "2026-12-31T17:44:31.717174"
 }
