@@ -1605,7 +1605,9 @@
     "i said that i am tired vs i said that i was tired",
     "she asked me where i live vs she asked me where i lived",
     "everyday vs every day",
-    "because vs beacuse"
+    "because vs beacuse",
+    "its vs it's (possessive vs contraction) vs their vs there (common mix)",
+    "theyre vs their (contraction vs possessive)"
   ],
-  "last_updated": "2027-01-01T09:26:01.951601"
+  "last_updated": "2027-01-01T14:47:22.032764"
 }
